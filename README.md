@@ -1,1 +1,1 @@
-# gumdo
+# gumdo : vocabulaire Haidong Gumdo
